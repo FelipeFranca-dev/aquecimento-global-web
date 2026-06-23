@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <title>Aquecimento Global</title>
+</head>
+
+<body class="define">
+  <header>
+    <h1>Aquecimento Global</h1>
+  </header>
+
+  <div class="carrossel-container">
+    <h2>Informações sobre Aquecimento Global</h2>
+    <div class="carrossel-container">
+      <div class="swiper tranding-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide tranding-slide">
+            <div class="tranding-slide-img">
+              <img src="img/image 001.jpg" alt="Slide 1" />
+            </div>
+            <div class="tranding-slide-content">
+              <div class="tranding-slide-content-bottom">
+                <h2>1. O que é o Aquecimento Global</h2>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide tranding-slide">
+
+            <div class="tranding-slide-content">
+              <a href="CausasAquecimento.html" rel="noopener noreferrer">
+                <img src="img/image 002.jpg" alt="Causas do Aquecimento Global" />
+              </a>
+              <div class="tranding-slide-content-bottom">
+                <h2>2. Causas do Aquecimento Global</h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide tranding-slide">
+
+            <div class="tranding-slide-content">
+              <a href="Consequências.html" rel="noopener noreferrer">
+                <img src="img/image 003.jpg" alt="Consequências" />
+              </a>
+              <div class="tranding-slide-content-bottom">
+                <h2>
+                  3. Consequências do Aquecimento Global
+                </h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide tranding-slide">
+
+            <div class="tranding-slide-content">
+              <a href="final.html" rel="noopener noreferrer">
+                <img src="img/image 004.jpg" alt="final" />
+              </a>
+              <div class="tranding-slide-content-bottom">
+                <h2>
+                  4. Possiveis Soluções para o Aquecimento Global
+                </h2>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="parallax-1"></div>
+
+  <section>
+    <h1>O que é Aquecimento Global?</h1>
+    <p>
+      Aquecimento Global é um fenômeno no qual ocorre o aumento constante da
+      temperatura média (1,5°). Isso é considerado "normal", porém, ele está
+      sofrendo uma intensificação ao longo dos anos, e a tendência é só
+      aumentar. Este fenômeno está relacionado com as ações antrópicas
+      (Atividades/feitos do homem). A nasa detectou que a temperatura está em
+      1,29°, o qual está acima da média, estes dados são contados desde 1880
+      até 2024, o que mostra que esse fenômeno é a longo prazo e acontece
+      desde a segunda revolução industrial.
+    </p>
+    <h2>Como ocorre o fenômeno?</h2>
+    <p>
+      O planeta é coberto por uma camada de gases, as quais tem a composição
+      de gás carbônico (CO²), metano (CH4), óxido nitroso (N²O) e vapor de
+      água. Ela faz com que o calor dos raios solares absorvidos sejam
+      impedidos de serem dispersos totalmente, mantendo a temperatura
+      equilibrada. Parte da radiação solar que chega é refletida de volta ao
+      espaço; a outra parte é absorvida pela superfície terrestre e oceanos; e
+      uma outra parte é retida pela camada de gases, a qual ocorre um fenômeno
+      natural chamado efeito estufa.
+    </p>
+    <h2>Níveis de Emissão em tempo real</h2>
+    <div id="co2-counter" style="font-size: 3rem; color: var(--vermelho-fogo); margin: 40px 0; text-align: center;">
+      CO₂ na atmosfera: <span id="co2-value">420.00</span>
+      <span id="ppm-tooltip"
+        style="color: var(--marrom); cursor: pointer; text-decoration: underline; font-weight: bold;">ppm</span>
+    </div>
+
+    <div id="co2-tooltip-text"
+      style="display: none; max-width: 450px; margin: 0 auto 40px; padding: 15px; background: var(--marrom); color: white; border-radius: 8px; text-align: justify; font-size: 1rem; cursor: default; line-height: 1.5;">
+      <strong>ppm</strong> significa <em>partes por milhão</em>, que é uma unidade de medida usada para expressar a
+      concentração de um gás ou substância em um volume de ar ou solução. No contexto atmosférico, 1 ppm corresponde a
+      uma molécula de gás para cada milhão de moléculas totais no ar. Essa medida é crucial para quantificar gases de
+      efeito estufa, como o dióxido de carbono (CO₂), permitindo avaliar seu impacto na composição da atmosfera e,
+      consequentemente, no aquecimento global.
+    </div>
+
+    <section>
+      <h2>Crescimento do CO₂ na Atmosfera (ppm) ao Longo dos Anos</h2>
+      <table id="co2-table" border="1" cellspacing="0" cellpadding="8"
+        style="width: 100%; max-width: 600px; margin: 20px auto; border-collapse: collapse; text-align: center;">
+        <thead style="background-color: var(--marrom); color: white;">
+          <tr>
+            <th>Ano</th>
+            <th>Concentração de CO₂ (ppm)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1960</td>
+            <td>316.9</td>
+          </tr>
+          <tr>
+            <td>1970</td>
+            <td>325.7</td>
+          </tr>
+          <tr>
+            <td>1980</td>
+            <td>338.7</td>
+          </tr>
+          <tr>
+            <td>1990</td>
+            <td>354.2</td>
+          </tr>
+          <tr>
+            <td>2000</td>
+            <td>369.4</td>
+          </tr>
+          <tr>
+            <td>2010</td>
+            <td>389.9</td>
+          </tr>
+          <tr>
+            <td>2020</td>
+            <td>414.2</td>
+          </tr>
+          <tr>
+            <td>2024</td>
+            <td>420.0</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </section>
+  <footer>
+    <p>&copy; CC Unip, Todos os direitos reservados.</p>
+  </footer>
+  <button onclick="subirPagina()">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+  <script>
+    const TrandingSlider = new Swiper(".tranding-slider", {
+      effect: "coverflow",
+      spacebetween: 50,
+      grabCursor: true,
+      centeredSlides: true,
+      loop: true,
+      slidesPerView: "auto",
+      coverflowEffect: {
+        rotate: 0,
+        stretch: 0,
+        depth: 250,
+        modifier: 2.5,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+  </script>
+  <script>
+    function subirPagina() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+  <script src="main.js"></script>
+</body>
+
+</html>
